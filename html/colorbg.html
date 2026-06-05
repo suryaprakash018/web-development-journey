@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Surya's Profile Card</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #268d8d, #ad532573);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      flex-direction: column;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(214, 19, 19, 0.2);
+      width: 300px;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .card img {
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+
+    .card h2 {
+      margin: 15px 0 5px;
+      color: #433131;
+    }
+
+    .card p {
+      color: #777;
+      font-size: 14px;
+    }
+
+    .card button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #2193b0;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .card button:hover {
+      background-color: #17637e;
+    }
+
+    .play-btn {
+      margin-top: 15px;
+      background-color: #ff6f61;
+    }
+
+    .play-btn:hover {
+      background-color: #e85c4f;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Profile Card -->
+  <div class="card">
+    <img src="https://i.ibb.co/21CXwpWN/IMG-20250711-210119.jpg" alt="Surya Photo">
+    <h2>Surya Prakash</h2>
+    <p>MCA Student at LPU</p>
+    <button onclick="alert('Hello from Surya!')">Say Hi 👋</button>
+    <button class="play-btn" onclick="playMusic()">Play Music 🎵</button>
+  </div>
+
+  <!-- Music Script -->
+  <script>
+    function playMusic() {
+      const audio = new Audio("https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3");
+      audio.loop = true;
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>
